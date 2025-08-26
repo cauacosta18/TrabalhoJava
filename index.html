@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="inicio.css">
+    <link rel="stylesheet" href="conteudo-principal.css">
+    <link rel="stylesheet" href="topicos.css">
+    <link rel="stylesheet" href="referencias.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="aside.css">
+</head>
+<body>
+    <script>
+        function toggleDiv() {
+            const div = document.getElementById("navbar");
+            if (div.classList.contains("mostrar")) {
+            div.classList.remove("mostrar");
+            setTimeout(() => div.style.display = "none", 500);
+            } else {
+            div.style.display = "flex";
+            setTimeout(() => div.classList.add("mostrar"), 10);
+            }
+        }
+    </script>
+    <header>
+        <h1>Estudo sobre Linguagens de Programação</h1>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#">Início</a>
+                </li>
+                <li>
+                    <button onclick="toggleDiv()">Navbar</button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <aside id="navbar">
+            <nav>
+                <ul id="menu-suspenso">
+                    <li>
+                        <a href="#criador">Quem foi seu criador?</a>
+                    </li>
+                    <li>
+                        <a href="#quando">Quando foi criada?</a>
+                    </li>
+                    <li>
+                        <a href="#por-que">Por que foi criada?</a>
+                    </li>
+                    <li>
+                        <a href="#paradigmas">Paradigma</a>
+                    </li>
+                    <li>
+                        <a href="#nivel">Nível de Máquina</a>
+                    </li>
+                    <li>
+                        <a href="#sintaxe">Sintaxe Básica</a>
+                    </li>
+                    <li>
+                        <a href="#curiosidades">Curiosidades sobre Java</a>
+                    </li>
+                    <li>
+                        <a href="#vantagens">Por que usar Java?</a>
+                    </li>
+                    <li>
+                        <a href="#referencias">Referências</a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+        <section id="inicio-pagina">
+            <nav>
+                <ul id="menu-suspenso">
+                    <li>
+                        <a href="#criador">Quem foi seu criador?</a>
+                    </li>
+                    <li>
+                        <a href="#quando">Quando foi criada?</a>
+                    </li>
+                    <li>
+                        <a href="#por-que">Por que foi criada?</a>
+                    </li>
+                    <li>
+                        <a href="#paradigmas">Paradigma</a>
+                    </li>
+                    <li>
+                        <a href="#nivel">Nível de Máquina</a>
+                    </li>
+                    <li>
+                        <a href="#sintaxe">Sintaxe Básica</a>
+                    </li>
+                    <li>
+                        <a href="#curiosidades">Curiosidades sobre Java</a>
+                    </li>
+                    <li>
+                        <a href="#vantagens">Por que usar Java?</a>
+                    </li>
+                    <li>
+                        <a href="#referencias">Referências</a>
+                    </li>
+                </ul>
+            </nav>
+            <div>
+                <div id="texto-inicio">
+                    <h1>JAVA: O Básico da Linguagem</h1>
+                    <p>Bem vindo ao nosso projeto, aqui apresentaremos um início a linguagem JAVA. O conteúdo aqui disponibilizado foi confeccionado pela nossa equipe com base nas referências disponibilizadas também neste mesmo site.</p>
+                </div>
+                <img src="img/java-logo.png" alt="logo do Java">
+            </div>
+        </section>
+        <section id="conteudo-principal">
+            <article class="topico" id="criador">
+                <div id="texto-criador">
+                    <h2>Quem foi seu criador?</h2>
+                    <p>Java é uma linguagem de programação orientada a objetos desenvolvida na década de 90 por uma equipe de programadores chefiada por James Gosling, na empresa Sun Microsystems.</p>
+                </div>
+                <img src="img/james.jpg" alt="James Gosling">
+            </article>
+            <article class="topico" id="quando">
+                <h2>Quando foi criada?</h2>
+                <p class="caixa-texto alinhado-esquerda">A linguagem Java foi criada em 1995 por James Gosling, enquanto trabalhava na Sun Microsystems. O desenvolvimento começou em 1991, e a primeira versão pública foi lançada em janeiro de 1996, com o nome de código Oak, que depois foi mudado para Java.</p>
+            </article>
+            <article class="topico" id="por-que">
+                <h2>Por que foi criada?</h2>
+                <p class="caixa-texto alinhado-direita">A linguagem Java foi criada com o objetivo de desenvolver software para dispositivos eletrônicos diversos, com foco na portabilidade e independência de plataforma. A famosa frase "Write Once, Run Anywhere" (Escreva Uma Vez, Execute em Qualquer Lugar) resume bem essa filosofia. A linguagem surgiu da necessidade de criar aplicações que pudessem ser executadas em diferentes sistemas operacionais e dispositivos sem a necessidade de modificações no código.</p>
+            </article>
+            <article class="topico" id="paradigmas">
+                <h2>Paradigmas</h2>
+                <p>Os paradigmas na computação são formas diferentes de construir um código ao estruturar uma funcionalidade em determinado programa. Atualmente a maioria das linguagens de programação suportam múltiplos paradigmas, sendo uma etapa importante para o crescimento de qualquer programador escolher a linguagem e paradigma de programação que iram se especializar.</p>
+                <p>Os paradigmas de programação mais comuns hoje em dia são a programação orientada a objetos, a programação procedural e a programação funcional.</p>
+                <p>O JAVA é uma linguagem multi-paradigma, suportando mais de um paradigma de programação. Dentre os suportados estão: a Programação Orientada a Objetos (POO), Programação Procedural, Programação Funcional e Programação Estruturada.</p>
+                <div class="caixa-texto-titulo">
+                    <h3>Programação Orientada a Objetos (POO)</h3>
+                    <p>Nela, é possível criar classes, das quais podemos criar objetos que herdaram as características da classe de que foram estanciados. Esse tipo de programação permite uma grande reutilização de código e facilita a sua manutenção além de fornecer métodos para aumentar a segurança do código em que for implementada. Por conta de suas características, ela é uma ótima opção para se conectar ao banco de dados.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>Programação Procedural</h3>
+                    <p>Neste tipo de programação, o código funciona como um guia passo a passo para realizar determinada funcionalidade. Permite também a implementação de sub-rotinas (métodos) para realizar determinadas funções do sistema. Ela é um tipo de programação ideal para iniciantes além de também ser usada em scripts simples e tarefas de automação.</p>
+                </div>
+                <div class="container">
+                    <div class="caixa-texto-titulo" id="pro-funcional">
+                        <h3>Programação Funcional</h3>
+                        <p>Na programação funcional, cálculos são tratados como avaliações de funções matemáticas.</p>
+                    </div>
+                    <div class="caixa-texto-titulo" id="pro-estruturada">
+                        <h3>Programação Estruturada</h3>
+                        <p>Na programação estruturada o código é construído por estruturas simples, usando sub-rotinas e as funções.</p>
+                    </div>
+                </div>
+            </article>
+            <div id="fundo-sem-detalhe">
+                <article class="topico" id="nivel">
+                    <h2>Nível de Máquina</h2>
+                    <p class="caixa-texto">A linguagem JAVA é uma linguagem de alto nível, isto porque, ela é mais semelhante a nossa língua do que a da máquina, sendo mais fácil de entender as funcionalidades dos comandos, permitindo que os programadores foquem no algoritmo, enquanto a linguagem cuida dos detalhes técnicos.<br>Outro detalhe do JAVA é que ele usa uma máquina virtual para carregar e executar seus aplicativos, a JVM (Java Virtual Machine ou Máquina Virtual Java). Essa característica também permite que ela possa funcionar em qualquer sistema operacional.<br>Em outras linguagens como C, o código precisa ser compilado para ser rodado, o que não é necessário em códigos escritos em Java por causa da JVM.</p>
+                </article>
+                <article class="topico" id="sintaxe">
+                    <h2>Sintaxe Básica</h2>
+                    <p class="caixa-texto">O nome do arquivo deve ser idêntico ao nome da classe. Na maioria das vezes, cada classe está em um arquivo separado com a extensão .java. Os arquivos de classe geralmente são agrupados em pastas chamadas pacotes. Os caracteres diferenciam maiúsculas de minúsculas, por exemplo, String não é igual a string.<br>O início do processamento do programa Java sempre começa no método principal: public static void main(String[] args). O método main() é uma parte obrigatória de qualquer programa Java. Método (procedimento, função) é uma sequência de comandos que define o comportamento de um objeto. A ordem dos métodos no arquivo do programa é irrelevante.<br>Lembre-se de que a primeira letra do nome de uma classe é maiúscula. Se estiver usando várias palavras, use letras maiúsculas para a primeira letra de cada palavra (por exemplo, MyFirstJavaClass). Já os nomes de todos os métodos começam com letra minúscula; ao usar várias palavras, as letras subsequentes são maiúsculas (por exemplo, public void myFirstMethodName()). Os arquivos são salvos com o nome da classe e a extensão .java (por exemplo, MyFirstJavaClass.java).<br>Na sintaxe Java, existem delimitadores {...} que denotam um bloco de código e uma nova área de código. Cada instrução deve terminar com um ponto e vírgula.</p>
+                </article>
+            </div>
+            <article class="topico" id="curiosidades">
+                <h2>Curiosidades</h2>
+                <div class="grid">
+                <div class="caixa-texto-titulo">
+                    <h3>Origem no café</h3>
+                    <p>A equipe de desenvolvimento, liderada por James Gosling, era conhecida por consumir muito café, e o nome "Java" foi escolhido durante uma pausa para o café.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>Write Once, Run Anywhere (WORA)</h3>
+                    <p>Um dos pilares do Java é sua portabilidade, permitindo que o código seja executado em diferentes sistemas operacionais com uma JVM.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>Desenvolvimento inicial para eletrônicos</h3>
+                    <p>Java foi originalmente concebida para dispositivos embarcados, como TVs interativas, antes de se tornar popular na web.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>Gerenciamento automático de memória</h3>
+                    <p>O Garbage Collection, recurso do Java, gerencia a memória automaticamente, aliviando os desenvolvedores dessa tarefa.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>Popularidade em aplicações empresariais</h3>
+                    <p>Java é amplamente utilizada em grandes sistemas devido à sua robustez, segurança e escalabilidade.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>Base do desenvolvimento Android</h3>
+                    <p>Por muito tempo, Java foi a linguagem principal para desenvolvimento Android, até a ascensão do Kotlin.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>Independência de plataforma</h3>
+                    <p>A JVM permite que o código Java seja executado em diferentes sistemas operacionais sem modificações.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>Sintaxe orientada a objetos</h3>
+                    <p>Java é uma linguagem orientada a objetos, onde tudo é tratado como um objeto, facilitando a modelagem do mundo real em código.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>Segurança</h3>
+                    <p>Java possui recursos de segurança que protegem contra códigos maliciosos, tanto no compilador quanto no tempo de execução.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>Simplicidade</h3>
+                    <p>O Java foi projetado para ser mais simples que linguagens como C/C++, removendo recursos desnecessários e simplificando a sintaxe.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>Alto desempenho</h3>
+                    <p>O Java oferece bom desempenho, e o Garbage Collection contribui para a facilidade de desenvolvimento.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>Aquisição pela Oracle</h3>
+                    <p>A Oracle adquiriu a Sun Microsystems, detentora do Java, em 2010.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>Código aberto</h3>
+                    <p>O Java é uma linguagem de código aberto e gratuita, com a Oracle oferecendo o JDK para download.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>JVM</h3>
+                    <p>A Java Virtual Machine (JVM) interpreta o código Java (bytecode) para diferentes sistemas operacionais.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>Atualizações frequentes</h3>
+                    <p>Atualizações periódicas do Java são recomendadas para garantir melhor desempenho, estabilidade e segurança.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>Linguagem versátil</h3>
+                    <p>Java é utilizada em diversos tipos de aplicações, desde software empresarial até desenvolvimento mobile e jogos.</p>
+                </div>
+                <div class="caixa-texto-titulo">
+                    <h3>Comunidade ativa</h3>
+                    <p>Java possui uma comunidade de desenvolvedores ativa e engajada, contribuindo para o desenvolvimento e aprimoramento da linguagem.</p>
+                </div>
+                </div>
+            </article>
+            <article class="topico" id="vantagens">
+                <h2>Por que usar Java</h2>
+                <div class="grid">
+                    <div class="caixa-texto-titulo alinhado-esquerda">
+                        <h3>Robustez e segurança</h3>
+                        <p>Java tem gerenciamento automático de memória (garbage collector) e muitas ferramentas para evitar erros comuns, tornando os programas mais estáveis e seguros.</p>
+                    </div>
+                    <div class="caixa-texto-titulo alinhado-direita">
+                        <h3>Ampla comunidade</h3>
+                        <p>Tem uma grande comunidade mundial, muita documentação, frameworks, bibliotecas e suporte em várias áreas, desde aplicações web até mobile (Android).</p>
+                    </div>
+                    <div class="caixa-texto-titulo alinhado-esquerda">
+                        <h3>Desempenho razoável</h3>
+                        <p>Embora não seja tão rápido quanto linguagens compiladas diretamente para máquina (como C++), Java é rápido o suficiente para a maioria dos sistemas empresariais.</p>
+                    </div>
+                    <div class="caixa-texto-titulo alinhado-direita">
+                        <h3>Uso corporativo</h3>
+                        <p>Muitas empresas grandes usam Java para sistemas críticos, então aprender essa linguagem abre portas no mercado de trabalho.</p>
+                    </div>
+                </div>
+                <div class="caixa-texto-titulo" id="portabilidade">
+                    <h3>Portabilidade</h3>
+                    <p>Java é famoso pelo lema “write once, run anywhere” (escreva uma vez, execute em qualquer lugar). Isso significa que programas Java podem rodar em várias plataformas sem precisar de grandes alterações.</p>
+                </div>
+            </article>
+        </section>
+        <section id="referencias">
+            <h2>Referências</h2>
+            <div class="grid">
+                <p>MOOC.FI. <strong>Programming paradigms</strong>; <em>Mooc.fi</em>. Disponível em: <a href="https://java-programming.mooc.fi/part-7/1-programming-paradigms" target="_blank">link</a>. Acesso em: 18 de agosto de 2025.</p>
+
+                <p>CHANDRAKANT, Kumar. <strong>Functional Programming in Java</strong>; <em>Baeldung</em>. Disponível em: <a href="https://www.baeldung.com/java-functional-programming" target="_blank">link</a>. Acesso em: 18 de agosto de 2025.</p>
+
+                <p>ITO, Giani Carla. <strong>Introdução a Linguagem de Programação Estruturada</strong>; <em>UTFPR</em>. Disponível em: <a href="http://goclasses.sh.utfpr.edu.br/wp-content/uploads/2021/06/1-LPE-Introducao.pdf" target="_blank">link</a>. Acesso em: 18 de agosto de 2025.</p>
+
+                <p>SOUZA, Francisco. <strong>Linguagens de baixo e alto nível:</strong> o que são e qual a diferença?; <em>Dio</em>. Disponível em: <a href="https://www.dio.me/articles/linguagens-de-baixo-e-alto-nivel-o-que-sao-e-qual-a-diferenca" target="_blank">link</a>. Acesso em: 18 de agosto de 2025.</p>
+
+                <p>COODESH. <strong>O que é JVM?</strong>; <em>Coodesh</em>. Disponível em: <a href="https://coodesh.com/blog/dicionario/o-que-e-jvm/" target="_blank">link</a>. Acesso em: 18 de agosto de 2025.</p>
+
+                <p>SQUIRRELS, John. <strong>Sintaxe Java:</strong> uma breve introdução à linguagem de programação; <em>Codegym</em>. Disponível em: <a href="https://codegym.cc/pt/groups/posts/pt.484.sintaxe-java-uma-breve-introducao-a-linguagem-de-programacao" target="_blank">link</a>. Acesso em: 18 de agosto de 2025.</p>
+
+                <p><strong>JAVA (LINGUAGEM DE PROGRAMAÇÃO)</strong>. <em>In:</em> WIKIPÉDIA, a enciclopédia livre. Flórida: <em>Wikimedia Foundation</em>, 2025. Disponível em: <a href="https://pt.wikipedia.org/w/index.php?title=Java_(linguagem_de_programa%C3%A7%C3%A3o)&oldid=69420355" target="_blank">link</a>. Acesso em: 18 de agosto de 2025.</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <a href="https://www.instagram.com/cedup_tb/" target="_blank">Instagram Cedup</a>
+    </footer>
+</body>
+</html>

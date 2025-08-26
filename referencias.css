@@ -1,0 +1,27 @@
+:root {
+    --fundo: #6A0202;
+    --fundo-clara: #A20000;
+    --fundo-escura: #3C0000;
+    --fonte-principal: #ececec;
+    --gradiente-principal: linear-gradient(135deg, #A20000, #3C0000);
+    --gradiente-transparente: linear-gradient(110deg, #ffffff00 0%, #6A0202 70%, #6A0202 100%);
+}
+#referencias .grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+}
+#referencias a {
+    text-decoration: underline;
+    font-weight: normal;
+}
+#referencias p {
+    display: inline-block;
+    width: 49%;
+    word-wrap: break-word;
+}
+#referencias {
+    padding: 20px;
+    background: var(--gradiente-principal);
+}

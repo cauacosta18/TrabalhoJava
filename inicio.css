@@ -1,0 +1,43 @@
+:root {
+    --fundo: #6A0202;
+    --fundo-clara: #A20000;
+    --fundo-escura: #3C0000;
+    --fonte-principal: #ececec;
+    --gradiente-principal: linear-gradient(135deg, #A20000, #3C0000);
+    --gradiente-transparente: linear-gradient(135deg, #00000000, #6A0202);
+}
+#inicio-pagina {
+    background: var(--gradiente-principal);
+    padding: 80px 15%;
+}
+#inicio-pagina img{
+    width: 50%;
+}
+#inicio-pagina ul {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 0;
+    margin: 0;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+#inicio-pagina li {
+    border-radius: 8px;
+    border: 1px solid var(--fonte-principal);
+    padding: 10px;
+    background-color: var(--fundo);
+}
+#inicio-pagina nav {
+    border: 2px solid var(--fonte-principal);
+    margin: 20px;
+    border-radius: 8px;
+}
+#inicio-pagina > div {
+    display: flex;
+    margin: 20px;
+    gap: 50px;
+    align-items: center;
+}

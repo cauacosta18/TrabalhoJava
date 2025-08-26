@@ -1,0 +1,37 @@
+:root {
+    --fundo: #6A0202;
+    --fundo-clara: #A20000;
+    --fundo-escura: #3C0000;
+    --fonte-principal: #ececec;
+    --gradiente-principal: linear-gradient(135deg, #A20000, #3C0000);
+    --gradiente-transparente: linear-gradient(110deg, #ffffff00 0%, #6A0202 70%, #6A0202 100%);
+}
+#conteudo-principal {
+    border-top: 2px solid var(--fonte-principal);
+    border-bottom: 2px solid var(--fonte-principal);
+    padding: 40px 0;
+    position: relative;
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+#conteudo-principal::before {
+    content: "";
+    position: absolute;
+    top: 0; bottom: 0; left: 0; right: 0;
+    display: block;
+    background-image: url("img/teste.png");
+    background-repeat: repeat;
+    background-size: 10px;
+    z-index: -2;
+    opacity: 0.25;
+}
+#conteudo-principal::after {
+    content: "";
+    position: absolute;
+    top: 0; bottom: 0; left: 0; right: 0;
+    display: block;
+    background: var(--gradiente-transparente);
+    z-index: -1;
+}

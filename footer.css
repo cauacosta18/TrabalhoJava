@@ -1,0 +1,34 @@
+:root {
+    --fundo: #6A0202;
+    --fundo-clara: #A20000;
+    --fundo-escura: #3C0000;
+    --fonte-principal: #ececec;
+    --gradiente-principal: linear-gradient(135deg, #A20000, #3C0000);
+    --gradiente-transparente: linear-gradient(135deg, #00000000, #6A0202);
+}
+footer {
+    background-color: var(--fundo);
+    padding: 20px;
+    border-top: 2px solid var(--fonte-principal);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+footer > a::before {
+    content: "";
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    background-size: cover;
+    position: relative;
+    display: inline-block;
+    bottom: 1px;
+    background-image:url("img/icons/instagram-icone.png");    
+}
+footer a{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+}

@@ -1,0 +1,158 @@
+:root {
+    --fundo: #6A0202;
+    --fundo-clara: #A20000;
+    --fundo-escura: #3C0000;
+    --fonte-principal: #ececec;
+    --gradiente-principal: linear-gradient(135deg, #A20000, #3C0000);
+    --gradiente-transparente: linear-gradient(110deg, #ffffff00 0%, #6A0202 70%, #6A0202 100%);
+}
+.caixa-texto {
+    background: var(--gradiente-principal);
+    padding: 40px;
+    border-radius: 8px;
+    border: 2px solid var(--fonte-principal);
+}
+.caixa-texto-titulo {
+    background: var(--gradiente-principal);
+    padding: 40px;
+    border-radius: 8px;
+    border: 2px solid var(--fonte-principal);
+}
+.topico {
+    margin: 20px 10%;
+}
+#criador {
+    width: 70%;
+    align-self: center;
+    justify-self: center;
+}
+#texto-criador {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#quando, #por-que {
+    margin: 0;
+}
+#quando h2, #por-que h2{
+    margin: 0px 15%;
+}
+.alinhado-esquerda{
+    width: 80%;
+    border-left: none;
+    padding-left: 15%;
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.alinhado-direita{
+    width: 80%;
+    justify-self: end;
+    padding-right: 15%;
+    border-right: none;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+#pro-funcional, #pro-estruturada {
+    width: 50%;
+}
+.container {
+    display: flex;
+    gap: 10px;
+}
+
+#por-que h2{
+    text-align: right;
+}
+
+#criador {
+    display: flex;
+}
+
+#paradigmas {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#sintaxe h2 {
+    text-align: right;
+}
+
+#fundo-sem-detalhe {
+    border: 2px solid var(--fonte-principal);
+    border-left: none;
+    border-right: none;
+    padding: 100px 0;
+    background: linear-gradient(to left, var(--fundo-clara), var(--fundo-escura));
+}
+
+#curiosidades h2{
+    text-align: center;
+}
+#curiosidades > .grid{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+.grid .caixa-texto-titulo{
+    width: 30%;
+    word-wrap: break-word; 
+}
+#curiosidades .grid .caixa-texto-titulo:hover {
+    transform: scale(1.1);
+}
+.grid .caixa-texto-titulo > p {
+    text-align: left;
+}
+#vantagens {
+    margin: 0;
+}
+#vantagens h2 {
+    margin-left: 15%;
+}
+#vantagens .grid{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+}
+#vantagens .alinhado-direita h3 {
+    text-align: right;
+}
+#vantagens .grid > div {
+    width: 49.25%;
+}
+#vantagens .alinhado-direita {
+    border-right: none;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+#vantagens .alinhado-esquerda {
+    border-left: none;
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+
+#vantagens .alinhado-direita p, #vantagens .alinhado-direita h3 {
+    margin-right: 20px;
+}
+#vantagens .alinhado-esquerda p, #vantagens .alinhado-esquerda h3 {
+    margin-left: 20px;
+}
+
+#portabilidade {
+    width: 100%;
+    margin: 10px 0;
+    padding-left: 15%;
+    padding-right: 15%;
+    border-left: none;
+    border-right: none;
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+}

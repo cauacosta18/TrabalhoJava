@@ -1,0 +1,59 @@
+@font-face {
+    font-family: "Montserrat";
+    src: url("fonts/Montserrat-VariableFont_wght.ttf") format("truetype");
+}
+* {
+    box-sizing: border-box;
+    transition: 100ms;
+}
+html {
+    scroll-behavior: smooth;
+}
+:root {
+    --fundo: #6A0202;
+    --fundo-clara: #A20000;
+    --fundo-escura: #3C0000;
+    --fonte-principal: #ececec;
+    --gradiente-principal: linear-gradient(135deg, #A20000, #3C0000);
+    --gradiente-transparente: linear-gradient(135deg, #00000000, #6A0202);
+}
+body {
+    color: var(--fonte-principal);
+    font-family: "Montserrat";
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-size: 18px;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--fundo);
+}
+a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: bold;
+}
+a:hover {
+    opacity: 50%;
+}
+ul {
+    list-style: none;
+}
+img {
+    width: 50%;
+    border-radius: 8px;
+}
+h1 {
+    font-weight: normal;
+    font-size: 2.25em;
+}
+h2 {
+    font-weight: normal;
+    font-size: 1.75em;
+}
+h3 {
+    font-weight: normal;
+    font-size: 1.5em;
+}

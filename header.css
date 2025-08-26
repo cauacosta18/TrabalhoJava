@@ -1,0 +1,41 @@
+:root {
+    --fundo: #6A0202;
+    --fundo-clara: #A20000;
+    --fundo-escura: #3C0000;
+    --fonte-principal: #ececec;
+    --gradiente-principal: linear-gradient(135deg, #A20000, #3C0000);
+    --gradiente-transparente: linear-gradient(135deg, #00000000, #6A0202);
+}
+header {
+    background-color: var(--fundo);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 20px;
+    border-bottom: 2px solid var(--fonte-principal);
+    height: 80px;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+header h1 {
+    font-size: 1em;
+    font-weight: normal;
+}
+header ul {
+    display: flex;
+    gap: 30px;
+}
+button {
+    border: none;
+    background-color: transparent;
+    font: inherit;
+    font-weight: bold;
+    color: inherit;
+}
+button:hover {
+    opacity: 50%;
+}
+button:active {
+    opacity: 30%;
+}
