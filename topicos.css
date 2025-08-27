@@ -76,8 +76,34 @@
     gap: 10px;
 }
 
+#sintaxe {
+    display: flex;
+    flex-direction: column;
+}
+
 #sintaxe h2 {
     text-align: right;
+}
+
+summary {
+    display: block;
+    cursor: pointer;
+    text-align: center;
+}
+
+summary:hover {
+    background-color: var(--fundo);
+    transform: scale(1.05);
+}
+
+pre, summary {
+    background-color: var(--fundo-escura);
+    padding: 20px;
+    border: 2px solid #ececec;
+    border-radius: 8px;
+    font-size: 0.75em;
+    width: 60%;
+    justify-self: center;
 }
 
 #fundo-sem-detalhe {
