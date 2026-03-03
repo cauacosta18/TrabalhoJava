@@ -16,6 +16,8 @@ aside {
     z-index: 1000;
     opacity: 0;
     display: none;
+    transition: 1s;
+    left: -100px;
 }
 aside::before {
     content: "";
@@ -31,6 +33,7 @@ aside::before {
 aside.mostrar {
     opacity: 1;
     display: flex;
+    left: 0;
 }
 aside ul {
     display: flex;

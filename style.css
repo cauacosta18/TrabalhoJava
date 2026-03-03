@@ -5,6 +5,7 @@
 * {
     box-sizing: border-box;
     transition: 100ms;
+    cursor: default;
 }
 html {
     scroll-behavior: smooth;
@@ -56,4 +57,7 @@ h2 {
 h3 {
     font-weight: normal;
     font-size: 1.5em;
+}
+button, a {
+    cursor: pointer;
 }
